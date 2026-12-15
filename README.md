@@ -518,6 +518,14 @@ Convert images to label-printer-ready formats.
 
 [Shugir/image-to-label](https://github.com/Shugir/image-to-label)
 
+### lbx-viewer
+
+Browser-based viewer for Brother P-touch Editor .lbx files, with PNG, SVG and CSV text export. Processes files locally without uploading them.
+
+![Stars](https://img.shields.io/github/stars/bsw1223good/lbx-viewer?style=flat) ![Last commit](https://img.shields.io/github/last-commit/bsw1223good/lbx-viewer?style=flat)
+
+[bsw1223good/lbx-viewer](https://github.com/bsw1223good/lbx-viewer)
+
 ---
 
 ## Label Design / General
